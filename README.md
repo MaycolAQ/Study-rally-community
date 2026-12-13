@@ -13,6 +13,9 @@ Study Rally
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" />
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white" />
+
+[Español](README.es.md) | [English](README.md)
+
 </p>What is Study Rally?
 
 Study Rally is an evolving study platform designed to help learners organize their own knowledge and turn it into meaningful study sessions.
